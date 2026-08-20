@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iArchers Support</title>
+  <meta name="description" content="iArchers support — contact, FAQ, and help for the archery scorebook app by IYAcademy.">
+  <meta name="theme-color" content="#24102E">
+  <style>
+    :root {
+      --bg: #1a0d22;
+      --panel: #2a1635;
+      --ink: #f4f0e8;
+      --muted: #b9aec4;
+      --line: rgba(244, 240, 232, 0.12);
+      --teal: #4a8fb8;
+      --accent: #e23d3d;
+      --card: #321b40;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #3a2150 0%, var(--bg) 46%);
+      color: var(--ink);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid var(--teal);
+      display: grid;
+      place-items: center;
+      background: #24102e;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    .mark span { color: var(--accent); }
+    .brand h1 {
+      margin: 0;
+      font-size: 1.35rem;
+      letter-spacing: -0.03em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .lang {
+      display: flex;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .lang button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 8px 14px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+    .lang button.active {
+      background: var(--teal);
+      color: #fff;
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      margin: 0 0 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 18px;
+    }
+
+    .lead {
+      font-size: 1.12rem;
+      margin: 0 0 10px;
+    }
+
+    .contacts {
+      display: grid;
+      gap: 12px;
+    }
+
+    a.btn {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--ink);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    a.btn strong { display: block; }
+    a.btn span { color: var(--muted); font-size: 0.92rem; }
+    a.btn:hover { border-color: var(--teal); }
+
+    details {
+      border-top: 1px solid var(--line);
+      padding: 12px 0 4px;
+    }
+    details:first-of-type { border-top: 0; padding-top: 0; }
+    summary {
+      cursor: pointer;
+      font-weight: 650;
+      list-style: none;
+    }
+    summary::-webkit-details-marker { display: none; }
+    details p {
+      color: var(--muted);
+      margin: 8px 0 4px;
+    }
+
+    ul { margin: 8px 0 0; padding-left: 18px; color: var(--muted); }
+    footer {
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+      margin-top: 28px;
+    }
+
+    [data-lang] { display: none; }
+    html[lang="tr"] [data-lang="tr"],
+    html[lang="en"] [data-lang="en"] { display: block; }
+    html[lang="tr"] .lang [data-set="tr"],
+    html[lang="en"] .lang [data-set="en"] { background: var(--teal); color: #fff; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="mark"><span>i</span>A</div>
+        <div>
+          <h1>iArchers</h1>
+          <p>IYAcademy</p>
+        </div>
+      </div>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set="tr">TR</button>
+        <button type="button" data-set="en">EN</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div data-lang="tr">
+        <h2>Destek</h2>
+        <p class="lead">Okçuluk skor defteri ve koç paneli için yardım.</p>
+        <p>Sorularınız, hata bildirimleri ve Coach Premium satın alma konularında bize yazabilirsiniz. Genelde e-posta ve WhatsApp üzerinden yanıtlarız.</p>
+      </div>
+      <div data-lang="en">
+        <h2>Support</h2>
+        <p class="lead">Help for the archery scorebook and coach hub.</p>
+        <p>Contact us for questions, bug reports, and Coach Premium purchases. We usually reply by email or WhatsApp.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="tr"><h2>İletişim</h2></div>
+      <div data-lang="en"><h2>Contact</h2></div>
+      <div class="contacts">
+        <a class="btn" href="mailto:yahyaizala@gmail.com">
+          <div>
+            <strong>E-mail</strong>
+            <span>yahyaizala@gmail.com</span>
+          </div>
+          →
+        </a>
+        <a class="btn" href="https://wa.me/905063671167">
+          <div>
+            <strong>WhatsApp</strong>
+            <span>+90 506 367 11 67</span>
+          </div>
+          →
+        </a>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="tr">
+        <h2>Sık sorulanlar</h2>
+        <details open>
+          <summary>Verilerim nerede saklanır?</summary>
+          <p>Antrenmanlar, skorlar ve profil bilgileri cihazınızda tutulur. İnternet olmadan da çalışır. Yedek için CSV dışa aktarmayı kullanın.</p>
+        </details>
+        <details>
+          <summary>Coach Premium nedir?</summary>
+          <p>Kişisel skor takibi ücretsizdir. Koç paneli (sporcu yönetimi, analiz, karşılaştırma, PDF/CSV rapor) tek seferlik Coach Premium satın alımı ile açılır. Satın alma Apple veya Google hesabınıza bağlıdır; aynı mağazada “Satın almaları geri yükle” ile geri getirilebilir.</p>
+        </details>
+        <details>
+          <summary>CSV nasıl paylaşılır?</summary>
+          <p>Okçu antrenmanları dışa aktarır; koç aynı dosyayı ilgili sporcuya içe aktarır. Dosya iArchers skor CSV formatında olmalıdır.</p>
+        </details>
+        <details>
+          <summary>Uygulama resmi yarışma kaydı mıdır?</summary>
+          <p>Hayır. iArchers kişisel antrenman ve koçluk skor takibi içindir; resmi federasyon kayıt sistemi değildir.</p>
+        </details>
+        <details>
+          <summary>Hangi diller destekleniyor?</summary>
+          <p>Türkçe, İngilizce, Almanca, Fransızca, Arapça, Hintçe, Japonca, Çince ve Kürtçe. Dil Ayarlar’dan değiştirilebilir.</p>
+        </details>
+      </div>
+      <div data-lang="en">
+        <h2>FAQ</h2>
+        <details open>
+          <summary>Where is my data stored?</summary>
+          <p>Sessions, scores, and profile data stay on your device. The app works offline. Use CSV export if you want a backup.</p>
+        </details>
+        <details>
+          <summary>What is Coach Premium?</summary>
+          <p>Personal scorekeeping is free. The coach hub (athletes, analytics, comparison, PDF/CSV reports) unlocks with a one-time Coach Premium purchase. Purchases follow your Apple or Google account; restore them with Restore Purchases in the same store.</p>
+        </details>
+        <details>
+          <summary>How does CSV transfer work?</summary>
+          <p>An archer exports sessions; a coach imports the same file onto the matching athlete. The file must be in iArchers score CSV format.</p>
+        </details>
+        <details>
+          <summary>Is this official competition scoring?</summary>
+          <p>No. iArchers is for personal training and coaching scorekeeping, not an official federation results system.</p>
+        </details>
+        <details>
+          <summary>Which languages are supported?</summary>
+          <p>Turkish, English, German, French, Arabic, Hindi, Japanese, Chinese, and Kurdish. Change the language in Settings.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="card">
+      <div data-lang="tr">
+        <h2>Uygulama</h2>
+        <ul>
+          <li>iOS ve Android</li>
+          <li>Geliştirici: IYAcademy — Dr. Yahya IZALA</li>
+          <li>Paket: com.iyakademy.iarchers</li>
+        </ul>
+      </div>
+      <div data-lang="en">
+        <h2>App</h2>
+        <ul>
+          <li>iOS and Android</li>
+          <li>Developer: IYAcademy — Dr. Yahya IZALA</li>
+          <li>Package: com.iyakademy.iarchers</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 IYAcademy · iArchers
+    </footer>
+  </div>
+
+  <script>
+    const root = document.documentElement;
+    function setLang(lang) {
+      root.lang = lang;
+      localStorage.setItem("iarchers-support-lang", lang);
+    }
+    const saved = localStorage.getItem("iarchers-support-lang");
+    const browserTr = (navigator.language || "tr").toLowerCase().startsWith("tr");
+    setLang(saved === "en" || saved === "tr" ? saved : (browserTr ? "tr" : "en"));
+    document.querySelectorAll(".lang button").forEach((btn) => {
+      btn.addEventListener("click", () => setLang(btn.getAttribute("data-set")));
+    });
+  </script>
+</body>
+</html>
